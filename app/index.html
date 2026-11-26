@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pakistan in Numbers — National Statistics Atlas</title>
+<meta name="description" content="Pakistan's population, economy, health, education and regions in one place — every figure with its source and year.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Pakistan <span>in Numbers</span></a>
+    <p class="tagline">The national statistics atlas — every figure with its source and year</p>
+  </div>
+  <nav aria-label="Main">
+    <a href="index.html">Overview</a>
+    <a href="population.html">Population</a>
+    <a href="economy.html">Economy</a>
+    <a href="people.html">People</a>
+    <a href="regions.html">Regions</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+<main>
+  <h1>Pakistan, in numbers</h1>
+  <p class="lede">241.5 million people, the world's fifth-largest population, a $373 billion economy and one of the youngest age profiles on earth. This atlas gathers the figures that describe the country — population, economy, health, education and the provinces — with the source and year beside each one.</p>
+
+  <div class="stat-grid">
+    <div class="stat"><div class="num">241.5m</div><div class="lbl">Population</div><div class="src">7th Census, PBS, 2023</div></div>
+    <div class="stat"><div class="num">$373bn</div><div class="lbl">GDP, nominal</div><div class="src">World Bank, 2024</div></div>
+    <div class="stat"><div class="num">2.5%</div><div class="lbl">Real GDP growth</div><div class="src">PBS, FY2024</div></div>
+    <div class="stat"><div class="num">66.1 yrs</div><div class="lbl">Life expectancy</div><div class="src">World Bank, 2023</div></div>
+    <div class="stat"><div class="num">60.7%</div><div class="lbl">Literacy (age 10+)</div><div class="src">PSLM, 2023–24</div></div>
+    <div class="stat"><div class="num">22.7 yrs</div><div class="lbl">Median age</div><div class="src">UN, 2024</div></div>
+  </div>
+
+  <section class="panel">
+    <h2 style="margin-top:0">The country at a glance</h2>
+    <p>Switch the chart to explore the three series visitors ask for most. Each one is drawn from the figures on this site's own pages.</p>
+    <div class="switch-row" role="group" aria-label="Choose a series">
+      <button type="button" class="active" data-metric="popTrend" data-value="pop" data-unit="m" data-label="Population of Pakistan by census, 1951–2023 (millions). Source: Pakistan Bureau of Statistics.">Population</button>
+      <button type="button" data-metric="gdpGrowth" data-value="v" data-unit="%" data-label="Real GDP growth, % per year, FY2019–FY2024. Source: Pakistan Bureau of Statistics.">GDP growth</button>
+      <button type="button" data-metric="inflation" data-value="v" data-unit="%" data-label="Consumer price inflation, annual average %, FY2019–FY2024. Source: Pakistan Bureau of Statistics.">Inflation</button>
+    </div>
+    <div id="hero-chart"></div>
+    <p class="chart-note" id="hero-chart-note">Population of Pakistan by census, 1951–2023 (millions). Source: Pakistan Bureau of Statistics.</p>
+  </section>
+
+  <div class="cols">
+    <section class="panel">
+      <h3>Where people live</h3>
+      <p>Punjab holds more than half the country. Sindh is the most urbanised province, and Karachi alone is home to 20.4 million people — more than many countries.</p>
+      <p><a href="population.html">Explore population →</a></p>
+    </section>
+    <section class="panel">
+      <h3>How the economy works</h3>
+      <p>Services produce 57.5% of GDP, agriculture 24.0% and industry 18.5%. Textiles are the largest export, and remittances from Pakistanis abroad — $30.3 billion in FY2024 — are nearly as large as all goods exports.</p>
+      <p><a href="economy.html">Explore the economy →</a></p>
+    </section>
+    <section class="panel">
+      <h3>Health and learning</h3>
+      <p>Life expectancy is 66.1 years, literacy is 60.7% and rising, but 22.8 million children are still out of school — the largest single challenge in the numbers.</p>
+      <p><a href="people.html">Explore people →</a></p>
+    </section>
+    <section class="panel">
+      <h3>The provinces</h3>
+      <p>From Punjab's 127.7 million people to Balochistan's vast, thinly settled 347,190 km² — five territories, five different stories.</p>
+      <p><a href="regions.html">Explore the regions →</a></p>
+    </section>
+  </div>
+
+  <section class="panel amber">
+    <h3 style="margin-top:0">How to read this atlas</h3>
+    <p>Every figure names its source and year. Fiscal years run July to June and are marked FY. Figures are rounded for display; where a number is an estimate it says so. The <a href="sources.html">Sources page</a> lists every publication behind every figure, and what this atlas does not yet cover.</p>
+  </section>
+</main>
+<footer class="site">
+  <div class="inner">
+    <nav aria-label="Footer">
+      <a href="index.html">Overview</a>
+      <a href="population.html">Population</a>
+      <a href="economy.html">Economy</a>
+      <a href="people.html">People</a>
+      <a href="regions.html">Regions</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <p>Pakistan in Numbers — an independent statistics atlas. Not affiliated with the Government of Pakistan or any statistics office. Figures: Pakistan Bureau of Statistics, State Bank of Pakistan, World Bank, United Nations. Updated November 2026.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population — Pakistan in Numbers</title>
+<meta name="description" content="Pakistan's population: census history, provinces, largest cities and age structure, with sources.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Pakistan <span>in Numbers</span></a>
+    <p class="tagline">The national statistics atlas — every figure with its source and year</p>
+  </div>
+  <nav aria-label="Main">
+    <a href="index.html">Overview</a>
+    <a href="population.html">Population</a>
+    <a href="economy.html">Economy</a>
+    <a href="people.html">People</a>
+    <a href="regions.html">Regions</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+<main>
+  <h1>Population</h1>
+  <p class="lede">241.5 million people at the 2023 census — up from 33.7 million at the first census in 1951. Pakistan has grown more than sevenfold in 72 years, and it is still growing at about 2.5% a year.</p>
+
+  <div class="stat-grid">
+    <div class="stat"><div class="num">241.5m</div><div class="lbl">Total population</div><div class="src">7th Census, PBS, 2023</div></div>
+    <div class="stat"><div class="num">2.55%</div><div class="lbl">Annual growth, 2017–2023</div><div class="src">PBS, 2023</div></div>
+    <div class="stat"><div class="num">38.8%</div><div class="lbl">Urban population</div><div class="src">PBS Census, 2023</div></div>
+    <div class="stat"><div class="num">287</div><div class="lbl">People per km²</div><div class="src">PBS Census, 2023</div></div>
+  </div>
+
+  <section class="panel">
+    <h2 style="margin-top:0">Seven censuses, one story: growth</h2>
+    <div data-chart="line" data-series="popTrend" data-value="pop" data-unit="m" data-label="Population by census, 1951–2023"></div>
+    <p class="chart-note">Population in millions at each census. Source: Pakistan Bureau of Statistics, census reports 1951–2023.</p>
+    <p>The fastest growth came between the 1981 and 1998 censuses, when the population rose by more than half. Growth has slowed since, but at 2.55% a year the country still adds roughly 6 million people annually — a city the size of Faisalabad, every year.</p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0">A very young country</h2>
+    <div data-chart="hbar" data-series="ageGroups" data-unit="%" data-label="Share of population by age band"></div>
+    <p class="chart-note">Share of population by age band. Source: UN World Population Prospects, 2024 (medium variant).</p>
+    <p>More than a third of Pakistanis are under 15, and the median age is 22.7 years. For every 100 people of working age there are about 70 dependants — mostly children. That is the country's biggest opportunity and its biggest test: the schools and jobs built in the next decade decide what this age bulge becomes.</p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0">Largest cities</h2>
+    <p>Click any column heading to sort the table.</p>
+    <div class="table-wrap">
+      <table data-sortable>
+        <caption>Cities over 1.5 million people, 2023 Census</caption>
+        <thead><tr><th>City</th><th>Province</th><th class="num" data-numeric>Population (millions)</th></tr></thead>
+        <tbody>
+          <tr><td>Karachi</td><td>Sindh</td><td class="num">20.4</td></tr>
+          <tr><td>Lahore</td><td>Punjab</td><td class="num">14.0</td></tr>
+          <tr><td>Faisalabad</td><td>Punjab</td><td class="num">3.7</td></tr>
+          <tr><td>Rawalpindi</td><td>Punjab</td><td class="num">3.4</td></tr>
+          <tr><td>Gujranwala</td><td>Punjab</td><td class="num">2.5</td></tr>
+          <tr><td>Multan</td><td>Punjab</td><td class="num">2.2</td></tr>
+          <tr><td>Hyderabad</td><td>Sindh</td><td class="num">1.9</td></tr>
+          <tr><td>Peshawar</td><td>Khyber Pakhtunkhwa</td><td class="num">1.9</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="source-note">Source: Pakistan Bureau of Statistics, 7th Population and Housing Census, 2023. City populations are the urban areas as counted in the census.</p>
+  </section>
+
+  <section class="panel green">
+    <h3 style="margin-top:0">What to watch</h3>
+    <p>The next census, due after 2023, will show whether growth has slowed below 2.5%. The urban share — 38.8% in 2023, up from 32.5% in 1998 — is the other number to follow: every percentage point of urbanisation moves about 2.4 million people into towns and cities.</p>
+  </section>
+</main>
+<footer class="site">
+  <div class="inner">
+    <nav aria-label="Footer">
+      <a href="index.html">Overview</a>
+      <a href="population.html">Population</a>
+      <a href="economy.html">Economy</a>
+      <a href="people.html">People</a>
+      <a href="regions.html">Regions</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <p>Pakistan in Numbers — an independent statistics atlas. Not affiliated with the Government of Pakistan or any statistics office. Figures: Pakistan Bureau of Statistics, World Bank, United Nations. Updated November 2026.</p>
+  </div>
+</footer>
+</body>
+</html>

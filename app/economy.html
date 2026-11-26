@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economy — Pakistan in Numbers</title>
+<meta name="description" content="Pakistan's economy: GDP, growth, inflation, trade, remittances and the sectors that make up GDP.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Pakistan <span>in Numbers</span></a>
+    <p class="tagline">The national statistics atlas — every figure with its source and year</p>
+  </div>
+  <nav aria-label="Main">
+    <a href="index.html">Overview</a>
+    <a href="population.html">Population</a>
+    <a href="economy.html">Economy</a>
+    <a href="people.html">People</a>
+    <a href="regions.html">Regions</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+<main>
+  <h1>Economy</h1>
+  <p class="lede">A $373 billion economy that grew 2.5% in FY2024 after contracting in FY2023 — a recovery, but a slow one, and inflation at 23.4% was still eating into household budgets.</p>
+
+  <div class="stat-grid">
+    <div class="stat"><div class="num">$373bn</div><div class="lbl">GDP, nominal</div><div class="src">World Bank, 2024</div></div>
+    <div class="stat"><div class="num">$1,545</div><div class="lbl">GDP per person</div><div class="src">World Bank, 2024</div></div>
+    <div class="stat"><div class="num">23.4%</div><div class="lbl">Inflation, FY2024</div><div class="src">PBS, FY2024</div></div>
+    <div class="stat"><div class="num">$30.3bn</div><div class="lbl">Remittances, FY2024</div><div class="src">State Bank of Pakistan</div></div>
+  </div>
+
+  <section class="panel">
+    <h2 style="margin-top:0">The size of the economy</h2>
+    <div class="switch-row" role="group" aria-label="Choose a GDP measure">
+      <button type="button" class="active" data-gdp="gdpNominal" data-unit="bn $" data-label="Nominal GDP in current US$ billions, 2019–2024. Source: World Bank.">Total GDP</button>
+      <button type="button" data-gdp="gdpPerCapita" data-unit=" $" data-label="GDP per person in current US$, 2019–2024. Source: World Bank.">Per person</button>
+    </div>
+    <div id="gdp-chart"></div>
+    <p class="chart-note" id="gdp-chart-note">Nominal GDP in current US$ billions, 2019–2024. Source: World Bank.</p>
+    <p>In dollar terms the economy is roughly the same size it was in 2022 — the rupee's fall masks growth in rupee terms. Per person, output is about $1,545 a year, which puts Pakistan among the world's lower-middle-income economies.</p>
+  </section>
+
+  <div class="cols">
+    <section class="panel">
+      <h3 style="margin-top:0">Growth: boom, bust, recovery</h3>
+      <div data-chart="bar" data-series="gdpGrowth" data-unit="%" data-label="Real GDP growth by fiscal year"></div>
+      <p class="chart-note">Real GDP growth, % per year. Source: Pakistan Bureau of Statistics, national accounts.</p>
+      <p>Growth hit 6.2% in FY2022, then the economy shrank 0.2% in FY2023 under floods, inflation and an IMF programme. FY2024's 2.5% is a recovery, not a boom.</p>
+    </section>
+    <section class="panel">
+      <h3 style="margin-top:0">Inflation: the squeeze</h3>
+      <div data-chart="bar" data-series="inflation" data-unit="%" data-label="Consumer price inflation by fiscal year"></div>
+      <p class="chart-note">Consumer price inflation, annual average %. Source: Pakistan Bureau of Statistics.</p>
+      <p>Prices rose 29.2% in FY2023 and 23.4% in FY2024 — the two worst years in the country's modern history. Food prices rose faster still, which is why inflation here is a poverty story, not just a chart.</p>
+    </section>
+  </div>
+
+  <section class="panel">
+    <h2 style="margin-top:0">What the economy is made of</h2>
+    <div data-chart="hbar" data-series="sectors" data-unit="%" data-label="Share of GDP by sector, FY2024"></div>
+    <p class="chart-note">Share of GDP by sector, FY2024. Source: Pakistan Bureau of Statistics.</p>
+    <p>Services dominate at 57.5% of GDP — trade, transport, finance and government. Agriculture still produces 24.0%, far more than in most economies at this income level, and employs about 37% of workers. Industry, at 18.5%, is the smallest of the three — the gap that every industrial policy here is trying to close.</p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0">Trade and the money sent home</h2>
+    <p>Click any column heading to sort the table.</p>
+    <div class="table-wrap">
+      <table data-sortable>
+        <caption>Trade in goods and remittances, US$ billions</caption>
+        <thead><tr><th>Fiscal year</th><th class="num" data-numeric>Exports</th><th class="num" data-numeric>Imports</th><th class="num" data-numeric>Remittances</th></tr></thead>
+        <tbody>
+          <tr><td>FY2019</td><td class="num">24.8</td><td class="num">55.3</td><td class="num">21.8</td></tr>
+          <tr><td>FY2020</td><td class="num">22.5</td><td class="num">44.6</td><td class="num">23.1</td></tr>
+          <tr><td>FY2021</td><td class="num">25.6</td><td class="num">56.4</td><td class="num">29.4</td></tr>
+          <tr><td>FY2022</td><td class="num">32.5</td><td class="num">72.3</td><td class="num">31.3</td></tr>
+          <tr><td>FY2023</td><td class="num">27.9</td><td class="num">55.3</td><td class="num">27.3</td></tr>
+          <tr><td>FY2024</td><td class="num">30.7</td><td class="num">54.8</td><td class="num">30.3</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="source-note">Source: State Bank of Pakistan, balance of payments data. Fiscal years run July to June.</p>
+    <p>Pakistan imports far more than it exports — a $24.1 billion goods deficit in FY2024. What closes the gap is not borrowing alone: the 9 million Pakistanis working abroad sent home $30.3 billion, almost exactly the value of all goods exports. Textiles are the biggest export at $16.7 billion, followed by rice at $3.9 billion.</p>
+  </section>
+
+  <section class="panel amber">
+    <h3 style="margin-top:0">The numbers behind the headlines</h3>
+    <p>Public debt stood at about 72% of GDP in FY2024 (IMF). The State Bank held $9.4 billion in foreign exchange reserves at June 2024. The rupee averaged about 283 to the US dollar across FY2024. Unemployment was 5.4% on the ILO's modelled estimate for 2023 — but most work is informal, so the figure hides more than it shows.</p>
+  </section>
+</main>
+<footer class="site">
+  <div class="inner">
+    <nav aria-label="Footer">
+      <a href="index.html">Overview</a>
+      <a href="population.html">Population</a>
+      <a href="economy.html">Economy</a>
+      <a href="people.html">People</a>
+      <a href="regions.html">Regions</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <p>Pakistan in Numbers — an independent statistics atlas. Not affiliated with the Government of Pakistan or any statistics office. Figures: Pakistan Bureau of Statistics, State Bank of Pakistan, World Bank, IMF. Updated November 2026.</p>
+  </div>
+</footer>
+</body>
+</html>

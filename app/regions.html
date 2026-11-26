@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regions — Pakistan in Numbers</title>
+<meta name="description" content="Pakistan's provinces and territories: population, area, capitals and urban share, with sources.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Pakistan <span>in Numbers</span></a>
+    <p class="tagline">The national statistics atlas — every figure with its source and year</p>
+  </div>
+  <nav aria-label="Main">
+    <a href="index.html">Overview</a>
+    <a href="population.html">Population</a>
+    <a href="economy.html">Economy</a>
+    <a href="people.html">People</a>
+    <a href="regions.html">Regions</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+<main>
+  <h1>Regions</h1>
+  <p class="lede">Four provinces, one capital territory, and two administered territories in the north. Click a province to see its detail — population, share, area, density and how urban it is.</p>
+
+  <section class="panel">
+    <h2 style="margin-top:0">Population by province</h2>
+    <div data-chart="hbar" data-series="provinces" data-unit="m" data-label="Population by province, 2023 Census"></div>
+    <p class="chart-note">Population in millions. Source: Pakistan Bureau of Statistics, 7th Population and Housing Census, 2023.</p>
+  </section>
+
+  <section>
+    <h2>Explore the provinces</h2>
+    <div class="prov-grid">
+      <button type="button" class="prov-card" data-province="punjab"><span class="p-name">Punjab</span><br><span class="p-pop">127.7m</span><br><span class="p-sub">Capital: Lahore</span></button>
+      <button type="button" class="prov-card" data-province="sindh"><span class="p-name">Sindh</span><br><span class="p-pop">55.7m</span><br><span class="p-sub">Capital: Karachi</span></button>
+      <button type="button" class="prov-card" data-province="kp"><span class="p-name">Khyber Pakhtunkhwa</span><br><span class="p-pop">40.9m</span><br><span class="p-sub">Capital: Peshawar</span></button>
+      <button type="button" class="prov-card" data-province="balochistan"><span class="p-name">Balochistan</span><br><span class="p-pop">14.9m</span><br><span class="p-sub">Capital: Quetta</span></button>
+      <button type="button" class="prov-card" data-province="ict"><span class="p-name">Islamabad Capital Territory</span><br><span class="p-pop">2.4m</span><br><span class="p-sub">Capital: Islamabad</span></button>
+    </div>
+
+    <div class="panel" id="province-detail">
+      <h3 class="detail-name">Punjab</h3>
+      <p class="detail-capital">Capital: Lahore</p>
+      <div class="detail-grid">
+        <div><div class="d-num detail-pop">127.7 million</div><div class="d-lbl">Population</div></div>
+        <div><div class="d-num detail-share">52.9% of Pakistan</div><div class="d-lbl">Share of the country</div></div>
+        <div><div class="d-num detail-area">205,344 km²</div><div class="d-lbl">Area</div></div>
+        <div><div class="d-num detail-density">622 people per km²</div><div class="d-lbl">Density</div></div>
+        <div><div class="d-num detail-urban">40.9% urban</div><div class="d-lbl">Urban share</div></div>
+      </div>
+      <p class="detail-note">Home to over half the country; the breadbasket — wheat, cotton and rice — and the industrial heartland around Lahore and Faisalabad.</p>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-top:0">All regions at a glance</h2>
+    <p>Click any column heading to sort the table.</p>
+    <div class="table-wrap">
+      <table data-sortable>
+        <caption>Provinces and territories, 2023 Census</caption>
+        <thead><tr><th>Region</th><th>Capital</th><th class="num" data-numeric>Population (m)</th><th class="num" data-numeric>Share (%)</th><th class="num" data-numeric>Area (km²)</th><th class="num" data-numeric>Urban (%)</th></tr></thead>
+        <tbody>
+          <tr><td>Punjab</td><td>Lahore</td><td class="num">127.7</td><td class="num">52.9</td><td class="num">205344</td><td class="num">40.9</td></tr>
+          <tr><td>Sindh</td><td>Karachi</td><td class="num">55.7</td><td class="num">23.1</td><td class="num">140914</td><td class="num">54.2</td></tr>
+          <tr><td>Khyber Pakhtunkhwa</td><td>Peshawar</td><td class="num">40.9</td><td class="num">16.9</td><td class="num">101741</td><td class="num">15.2</td></tr>
+          <tr><td>Balochistan</td><td>Quetta</td><td class="num">14.9</td><td class="num">6.2</td><td class="num">347190</td><td class="num">27.5</td></tr>
+          <tr><td>Islamabad Capital Territory</td><td>Islamabad</td><td class="num">2.4</td><td class="num">1.0</td><td class="num">906</td><td class="num">100.0</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="source-note">Source: Pakistan Bureau of Statistics, 7th Population and Housing Census, 2023. Urban shares are approximate, rounded from census tables. Gilgit-Baltistan (about 1.5 million people) and Azad Jammu and Kashmir (about 4.0 million) are administered territories counted separately from the 2023 census total shown here; together with the provinces they bring the country's area to 881,913 km².</p>
+  </section>
+</main>
+<footer class="site">
+  <div class="inner">
+    <nav aria-label="Footer">
+      <a href="index.html">Overview</a>
+      <a href="population.html">Population</a>
+      <a href="economy.html">Economy</a>
+      <a href="people.html">People</a>
+      <a href="regions.html">Regions</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <p>Pakistan in Numbers — an independent statistics atlas. Not affiliated with the Government of Pakistan or any statistics office. Figures: Pakistan Bureau of Statistics, 2023 Census. Updated November 2026.</p>
+  </div>
+</footer>
+</body>
+</html>

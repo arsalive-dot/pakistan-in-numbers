@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People — Pakistan in Numbers</title>
+<meta name="description" content="Pakistan's people: life expectancy, literacy, schooling, health and digital life, with sources.">
+<link rel="stylesheet" href="style.css">
+<script src="data.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="index.html">Pakistan <span>in Numbers</span></a>
+    <p class="tagline">The national statistics atlas — every figure with its source and year</p>
+  </div>
+  <nav aria-label="Main">
+    <a href="index.html">Overview</a>
+    <a href="population.html">Population</a>
+    <a href="economy.html">Economy</a>
+    <a href="people.html">People</a>
+    <a href="regions.html">Regions</a>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+<main>
+  <h1>People</h1>
+  <p class="lede">How long Pakistanis live, how much they learn, and how connected they are. The picture is mixed: health and schooling are improving slowly, but from a low base — and the gaps between men and women, and between city and village, are wide.</p>
+
+  <div data-tabs>
+    <div class="tab-row" role="group" aria-label="Choose a topic">
+      <button type="button" class="active" data-tab="health">Health</button>
+      <button type="button" data-tab="education">Education</button>
+      <button type="button" data-tab="digital">Digital life</button>
+      <button type="button" data-tab="environment">Environment</button>
+    </div>
+
+    <div data-panel="health">
+      <section class="panel">
+        <h2 style="margin-top:0">Health</h2>
+        <div class="fact-list">
+          <div class="fact"><div class="f-val">66.1 years</div><div class="f-lbl">Life expectancy at birth</div><div class="f-src">World Bank, 2023</div></div>
+          <div class="fact"><div class="f-val">55 per 1,000</div><div class="f-lbl">Infant mortality</div><div class="f-src">UN IGME, 2023</div></div>
+          <div class="fact"><div class="f-val">67 per 1,000</div><div class="f-lbl">Under-5 mortality</div><div class="f-src">UN IGME, 2023</div></div>
+          <div class="fact"><div class="f-val">154 per 100,000</div><div class="f-lbl">Maternal mortality</div><div class="f-src">UN MMEIG, 2023</div></div>
+          <div class="fact"><div class="f-val">1.1 per 1,000</div><div class="f-lbl">Physicians</div><div class="f-src">WHO, 2019</div></div>
+          <div class="fact"><div class="f-val">3.0% of GDP</div><div class="f-lbl">Health spending</div><div class="f-src">World Bank, 2021</div></div>
+        </div>
+        <p>Life expectancy has risen by about 10 years since 1990, but it still trails the South Asian average by roughly two years. The child numbers tell the story: 55 of every 1,000 babies do not reach their first birthday, and most of those deaths are preventable — clean water, nutrition and basic care. Health spending at 3.0% of GDP is among the lowest in the region, and most of it is paid out of pocket by families.</p>
+      </section>
+    </div>
+
+    <div data-panel="education" hidden>
+      <section class="panel">
+        <h2 style="margin-top:0">Education</h2>
+        <div class="fact-list">
+          <div class="fact"><div class="f-val">60.7%</div><div class="f-lbl">Adult literacy (age 10+)</div><div class="f-src">PSLM, 2023–24</div></div>
+          <div class="fact"><div class="f-val">68.0% vs 52.8%</div><div class="f-lbl">Literacy — men vs women</div><div class="f-src">PSLM, 2023–24</div></div>
+          <div class="fact"><div class="f-val">22.8 million</div><div class="f-lbl">Children out of school</div><div class="f-src">UNICEF, 2023</div></div>
+          <div class="fact"><div class="f-val">4.5 years</div><div class="f-lbl">Mean years of schooling</div><div class="f-src">UNDP, 2023/24</div></div>
+          <div class="fact"><div class="f-val">0.544</div><div class="f-lbl">Human Development Index</div><div class="f-src">UNDP, 2023/24 — rank 164 of 193</div></div>
+        </div>
+        <p>Literacy has crept up from about 45% in 2000 to 60.7% today, but the gender gap is still 15 points and the rural gap wider. The 22.8 million children out of school — the second-highest number in the world — is the figure that matters most for the country's future: a child out of school today is an adult without skills tomorrow.</p>
+      </section>
+    </div>
+
+    <div data-panel="digital" hidden>
+      <section class="panel">
+        <h2 style="margin-top:0">Digital life</h2>
+        <div class="fact-list">
+          <div class="fact"><div class="f-val">111 million</div><div class="f-lbl">Internet users (45.7% of people)</div><div class="f-src">DataReportal, Jan 2024</div></div>
+          <div class="fact"><div class="f-val">193 million</div><div class="f-lbl">Mobile connections</div><div class="f-src">DataReportal, Jan 2024</div></div>
+          <div class="fact"><div class="f-val">71.7 million</div><div class="f-lbl">Social media users</div><div class="f-src">DataReportal, Jan 2024</div></div>
+          <div class="fact"><div class="f-val">≈94%</div><div class="f-lbl">Access to electricity</div><div class="f-src">World Bank, 2022</div></div>
+        </div>
+        <p>Connectivity has grown faster than almost anything else in the country: internet use has roughly tripled in a decade. But more than half the population is still offline, and the gap is mostly rural — where the grid reaches but the signal and the smartphones often do not.</p>
+      </section>
+    </div>
+
+    <div data-panel="environment" hidden>
+      <section class="panel">
+        <h2 style="margin-top:0">Environment</h2>
+        <div class="fact-list">
+          <div class="fact"><div class="f-val">0.9 tonnes</div><div class="f-lbl">CO₂ emissions per person</div><div class="f-src">Global Carbon Budget, 2022</div></div>
+          <div class="fact"><div class="f-val">4.7%</div><div class="f-lbl">Forest cover</div><div class="f-src">FAO, 2020</div></div>
+          <div class="fact"><div class="f-val">287 per km²</div><div class="f-lbl">Population density</div><div class="f-src">PBS Census, 2023</div></div>
+          <div class="fact"><div class="f-val">22.7 years</div><div class="f-lbl">Median age</div><div class="f-src">UN WPP, 2024</div></div>
+        </div>
+        <p>Pakistan emits less than a tonne of CO₂ per person — a fraction of the world average — yet it is among the countries most exposed to climate change: the 2022 floods submerged a third of the country and displaced 33 million people. Forest cover at 4.7% is low and falling, though the Ten Billion Tree programme aims to reverse it.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="panel amber">
+    <h3 style="margin-top:0">The gap that runs through everything</h3>
+    <p>Read any two numbers on this page together and the same pattern appears: cities ahead of villages, men ahead of women, Punjab and Sindh ahead of Balochistan and the merged districts. The national average is useful, but the distribution is the story.</p>
+  </section>
+</main>
+<footer class="site">
+  <div class="inner">
+    <nav aria-label="Footer">
+      <a href="index.html">Overview</a>
+      <a href="population.html">Population</a>
+      <a href="economy.html">Economy</a>
+      <a href="people.html">People</a>
+      <a href="regions.html">Regions</a>
+      <a href="sources.html">Sources</a>
+    </nav>
+    <p>Pakistan in Numbers — an independent statistics atlas. Not affiliated with the Government of Pakistan or any statistics office. Figures: World Bank, UNDP, UNICEF, WHO, PSLM, DataReportal. Updated November 2026.</p>
+  </div>
+</footer>
+</body>
+</html>
